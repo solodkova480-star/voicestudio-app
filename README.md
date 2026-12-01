@@ -1,20 +1,22 @@
-# Voice Studio — установка
+# RE Voice — установка
 
 **Скачать последнюю версию:** [Releases → Latest](https://github.com/solodkova480-star/voicestudio-app/releases/latest)
 
 
 ## Windows
-1. Скачай `VoiceStudio-…-Windows.exe` и запусти.
+1. Скачай `REVoice-…-Windows.exe` и запусти.
 2. Если Windows пишет «Система Windows защитила ваш компьютер» — нажми **Подробнее → Выполнить в любом случае**.
    (Так Windows реагирует на любую новую программу без платной цифровой подписи.)
 3. Введи ключ активации.
 
 ## Mac (Apple Silicon: M1/M2/M3/M4)
-1. Скачай `VoiceStudio-…-Mac.zip`, открой — появится **Voice Studio.app**. Перетащи его в «Программы».
+1. Скачай `REVoice-…-Mac.zip`, открой — появится **RE Voice.app**. Перетащи его в «Программы».
 2. Первый запуск: открой приложение. Если мак пишет, что не может проверить разработчика —
    зайди в **Системные настройки → Конфиденциальность и безопасность**, внизу нажми **«Всё равно открыть»**.
    Если пишет «повреждено» — открой Терминал и выполни:
-   `xattr -cr "/Applications/Voice Studio.app"`
+   `xattr -cr "/Applications/RE Voice.app"`
 3. Введи ключ активации.
 
 Нужен интернет. Ключ привязывается к компьютеру.
+
+Вопросы и поддержка — Telegram [@Russsik_Engineer](https://t.me/Russsik_Engineer)
